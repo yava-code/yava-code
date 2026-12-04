@@ -1,5 +1,5 @@
 {
- "key": "40ad118a",
+ "key": "db85baa3",
  "stars": 48,
  "contributions": 1987,
  "repos": 45,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 15,
+  "current": 0,
   "longest": 19
  },
  "pins": [
