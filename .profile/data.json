@@ -1,6 +1,6 @@
 {
- "key": "79ca5062",
- "stars": 48,
+ "key": "e8305ba1",
+ "stars": 49,
  "contributions": 4168,
  "repos": 45,
  "followers": 5,
@@ -141,7 +141,7 @@
    "url": "https://github.com/yava-code/noitarl",
    "text": "Reinforcement Learning agent for Noita - train AI to play the roguelike using PPO and custom Lua-Python bridge",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Python",
    "topics": [
     "deep-learning",
@@ -215,7 +215,7 @@
    "url": "https://github.com/yava-code/noitarl",
    "text": "Reinforcement Learning agent for Noita - train AI to play the roguelike using PPO and custom Lua-Python bridge",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Python",
    "topics": [
     "deep-learning",
